@@ -1,0 +1,72 @@
+2026-04-07 21:54:54,373 - Input: calculate 4+5
+2026-04-07 21:54:55,841 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-07 21:54:55,852 - Selected Tool: calculator
+2026-04-07 21:54:55,853 - Output: Result: 9
+2026-04-07 21:55:16,181 - Input: i am saurabh
+2026-04-07 21:55:16,703 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-07 21:55:16,704 - Selected Tool: text
+2026-04-07 21:55:16,705 - Output: Processed query: i am saurabh
+2026-04-07 21:55:52,683 - Input: add 4 + 5
+2026-04-07 21:55:54,879 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-07 21:55:54,880 - Selected Tool: calculator
+2026-04-07 21:55:54,880 - Output: Calculation Error: invalid syntax (<string>, line 1)
+2026-04-07 21:56:23,008 - Input: calculate 4 + 6
+2026-04-07 21:56:23,686 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-07 21:56:23,687 - Selected Tool: calculator
+2026-04-07 21:56:23,687 - Output: Result: 10
+2026-04-07 22:11:00,585 - Input: calculate 8+46
+2026-04-07 22:11:02,076 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-07 22:11:02,089 - Selected Tool: calculator
+2026-04-07 22:11:02,089 - Output: Result: 54
+2026-04-07 22:11:17,816 - Input: hellow i am saurabh
+2026-04-07 22:11:18,406 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-07 22:11:18,408 - Selected Tool: text
+2026-04-07 22:11:18,408 - Output: Processed query: hellow i am saurabh
+2026-04-08 13:50:15,588 - Input: calculate 4+5
+2026-04-08 13:50:16,056 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 13:50:16,062 - Selected Tool: calculator
+2026-04-08 13:50:16,062 - Output: Result: 9
+2026-04-08 13:50:33,419 - Input: calculate 8-97
+2026-04-08 13:50:33,541 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 13:50:33,542 - Selected Tool: calculator
+2026-04-08 13:50:33,542 - Output: Result: -89
+2026-04-08 13:50:44,552 - Input: weather in nagpur
+2026-04-08 13:50:44,713 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 13:50:44,714 - Selected Tool: text
+2026-04-08 13:50:44,714 - Output: Processed query: weather in nagpur
+2026-04-08 13:51:19,196 - Input: add 4 + 5
+2026-04-08 13:51:19,397 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 13:51:19,398 - Selected Tool: calculator
+2026-04-08 13:51:19,398 - Output: Calculation Error: invalid syntax (<string>, line 1)
+2026-04-08 13:51:26,506 - Input: add 4+5
+2026-04-08 13:51:26,721 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 13:51:26,722 - Selected Tool: calculator
+2026-04-08 13:51:26,722 - Output: Calculation Error: invalid syntax (<string>, line 1)
+2026-04-08 13:51:35,494 - Input: calculate 4+5
+2026-04-08 13:51:35,657 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 13:51:35,657 - Selected Tool: calculator
+2026-04-08 13:51:35,657 - Output: Result: 9
+2026-04-08 14:04:05,772 - Input: add 4 +5
+2026-04-08 14:04:06,205 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:04:06,210 - Selected Tool: calculator
+2026-04-08 14:04:06,210 - Output: Calculation Error: invalid syntax (<string>, line 1)
+2026-04-08 14:07:40,021 - Input: add 4 + 5
+2026-04-08 14:07:40,584 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:07:40,590 - Selected Tool: calculator
+2026-04-08 14:07:40,590 - Output: Calculation Result: 9
+2026-04-08 14:07:40,763 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:07:51,242 - Input: now tell me 4+5
+2026-04-08 14:07:51,487 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:07:51,488 - Selected Tool: calculator
+2026-04-08 14:07:51,489 - Output: Calculation Result: 9
+2026-04-08 14:07:51,688 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:08:14,980 - Input: also what is the wther in nagpur
+2026-04-08 14:08:15,236 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:08:15,237 - Selected Tool: weather
+2026-04-08 14:08:15,237 - Output: Weather Tool: Fetching data for the location mentioned in: 'also what is the wther in nagpur'
+2026-04-08 14:08:15,472 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:17:25,327 - Input: what is 7+5
+2026-04-08 14:17:26,192 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:17:26,197 - Selected Tool: calculator
+2026-04-08 14:17:26,198 - Output: Calculation Result: 12
+2026-04-08 14:17:26,398 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

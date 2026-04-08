@@ -1,0 +1,8 @@
+2026-04-08 14:13:23,602 - User Input: what is 4+6
+2026-04-08 14:13:24,152 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:13:24,159 - Selected Tool: calculator
+2026-04-08 14:13:24,159 - Final Output: Calculation Result: 10
+2026-04-08 14:13:40,339 - User Input: weather in nagpur
+2026-04-08 14:13:40,512 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:13:40,513 - Selected Tool: weather
+2026-04-08 14:13:40,560 - Final Output: Weather in nagpur: 36.01°C, haze.
